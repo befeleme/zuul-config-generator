@@ -1,5 +1,14 @@
 # Zuul-config-generator
 
+> [!IMPORTANT] 
+> With the migration to [Packit as a dist-git CI], this project is now obsolete.
+> There is an equivalent [scripts/enroll-users.py] that is effectively taking over
+> the role of this script for creating enrollment PRs in [packit/deployment].
+
+[Packit as a dist-git CI]: https://fedoraproject.org/wiki/Changes/PackitDistgitCI
+[sctips/entroll-users.py]: https://github.com/packit/deployment/blob/main/scripts/enroll-users.py
+[packit/deployment]: https://github.com/packit/deployment
+
 Add your packages to Zuul CI in Fedora seamlessly.
 Generate new `fedora-distgits.yaml` in the current directory.
 It's ready to replace `resources/fedora-distigts.yaml` in `fedora-project-config` repository.
